@@ -1,0 +1,5 @@
+---Models in module 'partner_deduplicate_acl'---
+---Fields in module 'partner_deduplicate_acl'---
+---XML records in module 'partner_deduplicate_acl'---
+DEL ir.module.category: partner_deduplicate_acl.category
+NEW res.groups.privilege: partner_deduplicate_acl.res_groups_privilege_deduplicate_contacts

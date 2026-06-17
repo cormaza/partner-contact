@@ -1,0 +1,5 @@
+---Models in module 'partner_manual_rank'---
+---Fields in module 'partner_manual_rank'---
+---XML records in module 'partner_manual_rank'---
+DEL ir.config_parameter: partner_manual_rank.partner_rank_auto (noupdate)
+DEL ir.ui.view: partner_manual_rank.res_config_settings_view_form
