@@ -1,0 +1,4 @@
+---Models in module 'partner_external_map'---
+---Fields in module 'partner_external_map'---
+---XML records in module 'partner_external_map'---
+NEW ir.ui.view: partner_external_map.res_config_settings_view_form

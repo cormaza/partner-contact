@@ -1,0 +1,7 @@
+---Models in module 'partner_manual_rank'---
+---Fields in module 'partner_manual_rank'---
+partner_manual_rank / res.partner              / is_customer (boolean)         : not stored anymore
+partner_manual_rank / res.partner              / is_supplier (boolean)         : not stored anymore
+---XML records in module 'partner_manual_rank'---
+NEW ir.config_parameter: partner_manual_rank.partner_rank_auto (noupdate)
+NEW ir.ui.view: partner_manual_rank.res_config_settings_view_form

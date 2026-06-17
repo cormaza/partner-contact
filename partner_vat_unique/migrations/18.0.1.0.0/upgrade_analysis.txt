@@ -1,0 +1,4 @@
+---Models in module 'partner_vat_unique'---
+---Fields in module 'partner_vat_unique'---
+---XML records in module 'partner_vat_unique'---
+NEW ir.ui.view: partner_vat_unique.res_config_settings_view_form

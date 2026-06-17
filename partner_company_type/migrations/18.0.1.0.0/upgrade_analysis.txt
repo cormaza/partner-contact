@@ -1,0 +1,5 @@
+---Models in module 'partner_company_type'---
+---Fields in module 'partner_company_type'---
+---XML records in module 'partner_company_type'---
+NEW ir.ui.view: partner_company_type.res_partner_company_type_list_view
+DEL ir.ui.view: partner_company_type.res_partner_company_type_tree_view
