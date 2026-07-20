@@ -52,17 +52,17 @@ class TestPartnerExternalMap(BaseCommon):
         action = self.partner.with_user(self.user.id).open_map()
         self.assertEqual(
             action["url"],
-            "https://www.google.com/maps?ie=UTF8"
-            "&q=street_test street2_test Madrid Madrid Spain",
+            "https://www.google.com/maps/search/?api=1"
+            "&query=street_test street2_test Madrid Madrid Spain",
         )
 
     def test_open_route_map(self):
         action = self.partner.with_user(self.user.id).open_route_map()
         self.assertEqual(
             action["url"],
-            "https://www.google.com/maps?saddr=Tomelloso"
-            "&daddr=street_test street2_test Madrid Madrid "
-            "Spain&directionsmode=driving",
+            "https://www.google.com/maps/dir/?api=1&origin=Tomelloso"
+            "&destination=street_test street2_test Madrid Madrid "
+            "Spain&travelmode=driving",
         )
 
     def test_open_map_with_coordinates(self):
@@ -72,7 +72,9 @@ class TestPartnerExternalMap(BaseCommon):
         partner.sudo().partner_latitude = 39.15837
         partner.sudo().partner_longitude = -3.02145
         action = partner.open_map()
-        self.assertTrue(action["url"].startswith("https://www.google.com/maps?z="))
+        self.assertTrue(
+            action["url"].startswith("https://www.google.com/maps/search/?api=1&query=")
+        )
         self.assertIn("39.15837", action["url"])
         self.assertIn("-3.02145", action["url"])
 
